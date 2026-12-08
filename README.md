@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.manuj.online">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/manujrai/">LinkedIn</a> ·
-  <a href="https://www.manuj.online/Manuj/Manuj_Rai_Resume.pdf">Résumé</a> ·
+  <a href="https://www.manuj.online/Manuj/Manuj_Resume_2026.pdf">Résumé</a> ·
   <a href="mailto:manuj.services@gmail.com">Email</a>
 </p>
 
@@ -34,11 +34,14 @@ I'm open to AI engineering, backend and full-stack roles, and to select freelanc
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Karloo](https://karloo.vercel.app/) | 20+ free tools that run in the browser | Next.js, React, TypeScript, Tailwind, OpenAI |
-| [Trendverse](https://trendverse.netlify.app/) | Direct-to-consumer online store | Next.js, Supabase, Razorpay, Stripe |
-| [Hair Crezz](https://hair-crezz-salon.vercel.app/) | Salon booking template | Next.js, Supabase, Postgres, Twilio |
+| [Parchi](https://github.com/manuj-rai/parchi-front-desk) | AI front desk for small Indian clinics: a live Hindi/Hinglish voice demo with two LangGraph agents | Python, LangGraph, FastAPI, TypeScript |
+| [Karloo](https://karloo.vercel.app/) · [code](https://github.com/manuj-rai/karloo) | 20+ free tools that run in the browser | Next.js, React, TypeScript, Tailwind, OpenAI |
+| [DataForge](https://github.com/manuj-rai/DataForge) | Self-hosted app that imports Excel and CSV files into SQL Server | Python, Flask, pandas, SQL Server |
+| [Trendverse](https://trendverse-rho.vercel.app/) | Direct-to-consumer online store | Next.js, Supabase, Razorpay, Stripe |
+| [Hair Crezz](https://hair-crezz-salon.vercel.app/) · [code](https://github.com/manuj-rai/Hair-Crezz-Salon) | Reskinnable salon site with online booking and an admin dashboard | React, Vite, TypeScript, Supabase |
 | [Kat-Katha](https://kat-katha-web.vercel.app/) | Donation platform for an NGO | Next.js, Vercel Postgres, Razorpay, Resend |
 | [AI Twin](https://www.manuj.online/chat) | Chatbot that answers questions from my portfolio content | Next.js, Supabase, pgvector, OpenAI |
+| [Gen.AI](https://gen-ai-ebon.vercel.app) · [code](https://github.com/manuj-rai/Gen.AI) | RAG assistant over my portfolio data, with sources | FastAPI, LangChain, FAISS, OpenAI, Angular |
 
 ### Tech stack
 
