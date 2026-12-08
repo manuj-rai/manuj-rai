@@ -43,6 +43,8 @@ I'm open to AI engineering, backend and full-stack roles, and to select freelanc
 | [AI Twin](https://www.manuj.online/chat) | Chatbot that answers questions from my portfolio content | Next.js, Supabase, pgvector, OpenAI |
 | [Gen.AI](https://gen-ai-ebon.vercel.app) · [code](https://github.com/manuj-rai/Gen.AI) | RAG assistant over my portfolio data, with sources | FastAPI, LangChain, FAISS, OpenAI, Angular |
 
+Projects without a code link live in private repositories: my employer's code (including News Desk and AI Article Gen above), client work, and products I run. The [case studies](https://www.manuj.online/work) explain how each one is built.
+
 ### Tech stack
 
 - **Languages:** C#, TypeScript, JavaScript, Python, SQL
